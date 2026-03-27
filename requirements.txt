@@ -1,0 +1,4 @@
+```txt id="6s97ew"
+pandas
+numpy
+sqlite3
